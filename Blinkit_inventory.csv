@@ -1,0 +1,1001 @@
+sku_id,category,product_name,brand,mrp,selling_price,discount_percent,stock_qty
+10001,Vegetables,HUL Tomato,HUL,145,124.7,14,71
+10002,Vegetables,Nestle Capsicum,Nestle,322,235.06,27,16
+10003,Fruits,Tata Apple,Tata,139,94.52,32,13
+10004,Frozen,Zepto Fresh Ice Cream,Zepto Fresh,234,201.24,14,229
+10005,Breakfast,Amul Muesli,Amul,408,367.2,10,216
+10006,Bakery,Britannia Bun,Britannia,130,67.6,48,172
+10007,Vegetables,Parle Tomato,Parle,69,53.82,22,176
+10008,Breakfast,Amul Muesli,Amul,393,279.03,29,274
+10009,Vegetables,Nestle Carrot,Nestle,302,247.64,18,185
+10010,Breakfast,Nestle Cereal,Nestle,43,24.94,42,116
+10011,Beverages,Tata Juice,Tata,463,435.22,6,194
+10012,Beverages,ITC Coffee,ITC,103,79.31,23,181
+10013,Snacks,Nestle Cookies,Nestle,331,198.6,40,87
+10014,Frozen,Britannia Ice Cream,Britannia,256,194.56,24,138
+10015,Frozen,ITC Ice Cream,ITC,451,230.01,49,28
+10016,Snacks,ITC Chips,ITC,225,186.75,17,33
+10017,Snacks,ITC Crackers,ITC,128,75.52,41,255
+10018,Personal Care,Britannia Toothpaste,Britannia,155,142.6,8,126
+10019,Frozen,HUL Frozen Fries,HUL,402,253.26,37,219
+10020,Breakfast,ITC Peanut Butter,ITC,132,121.44,8,260
+10021,Household,Amul Detergent,Amul,460,427.8,7,78
+10022,Dairy,Local Butter,Local,52,39.52,24,195
+10023,Breakfast,Zepto Fresh Peanut Butter,Zepto Fresh,148,96.2,35,5
+10024,Vegetables,HUL Capsicum,HUL,413,243.67,41,174
+10025,Vegetables,Parle Onion,Parle,100,71,29,1
+10026,Beverages,Britannia Energy Drink,Britannia,279,262.26,6,152
+10027,Frozen,Tata Frozen Fries,Tata,98,75.46,23,82
+10028,Frozen,Amul Frozen Fries,Amul,326,260.8,20,250
+10029,Fruits,ITC Apple,ITC,469,379.89,19,122
+10030,Fruits,Local Banana,Local,60,57,5,248
+10031,Vegetables,Britannia Capsicum,Britannia,85,49.3,42,243
+10032,Frozen,HUL Ice Cream,HUL,290,179.8,38,216
+10033,Snacks,Tata Crackers,Tata,385,311.85,19,204
+10034,Bakery,Zepto Fresh Muffin,Zepto Fresh,251,233.43,7,126
+10035,Snacks,ITC Chips,ITC,30,18.9,37,283
+10036,Snacks,Tata Crackers,Tata,23,22.08,4,30
+10037,Snacks,Amul Chips,Amul,460,363.4,21,36
+10038,Frozen,HUL Ice Cream,HUL,362,249.78,31,109
+10039,Frozen,Local Ice Cream,Local,315,220.5,30,124
+10040,Household,Tata Tissue,Tata,68,63.92,6,220
+10041,Bakery,Parle Muffin,Parle,259,139.86,46,27
+10042,Vegetables,Parle Tomato,Parle,392,309.68,21,55
+10043,Snacks,Tata Nachos,Tata,294,211.68,28,71
+10044,Personal Care,HUL Soap,HUL,256,217.6,15,38
+10045,Household,Nestle Air Freshener,Nestle,45,26.55,41,276
+10046,Fruits,Tata Apple,Tata,105,77.7,26,248
+10047,Household,Parle Floor Cleaner,Parle,482,467.54,3,84
+10048,Personal Care,Parle Shampoo,Parle,155,77.5,50,232
+10049,Beverages,Zepto Fresh Coffee,Zepto Fresh,358,196.9,45,249
+10050,Dairy,HUL Curd,HUL,131,127.07,3,296
+10051,Frozen,ITC Frozen Peas,ITC,49,47.53,3,299
+10052,Household,Zepto Fresh Air Freshener,Zepto Fresh,100,97,3,260
+10053,Vegetables,Nestle Potato,Nestle,324,311.04,4,120
+10054,Personal Care,Local Shampoo,Local,146,91.98,37,20
+10055,Breakfast,Parle Oats,Parle,356,224.28,37,289
+10056,Frozen,HUL Frozen Corn,HUL,124,71.92,42,160
+10057,Snacks,Parle Cookies,Parle,87,50.46,42,153
+10058,Household,Nestle Dishwash,Nestle,24,17.04,29,288
+10059,Vegetables,Zepto Fresh Tomato,Zepto Fresh,129,87.72,32,135
+10060,Dairy,Nestle Paneer,Nestle,470,399.5,15,189
+10061,Beverages,Patanjali Cola,Patanjali,446,294.36,34,154
+10062,Breakfast,Amul Jam,Amul,361,234.65,35,153
+10063,Vegetables,HUL Potato,HUL,79,74.26,6,283
+10064,Dairy,HUL Paneer,HUL,329,286.23,13,175
+10065,Snacks,Zepto Fresh Cookies,Zepto Fresh,270,226.8,16,26
+10066,Vegetables,HUL Carrot,HUL,42,42,0,170
+10067,Dairy,Britannia Paneer,Britannia,399,287.28,28,282
+10068,Personal Care,Amul Lotion,Amul,77,73.92,4,76
+10069,Frozen,ITC Frozen Peas,ITC,318,206.7,35,75
+10070,Personal Care,Amul Soap,Amul,177,136.29,23,20
+10071,Bakery,Tata Cake,Tata,361,339.34,6,181
+10072,Frozen,Local Frozen Pizza,Local,403,366.73,9,121
+10073,Dairy,Parle Curd,Parle,32,28.48,11,170
+10074,Personal Care,HUL Soap,HUL,101,50.5,50,55
+10075,Personal Care,Patanjali Shampoo,Patanjali,133,117.04,12,235
+10076,Bakery,Tata Bun,Tata,134,132.66,1,98
+10077,Personal Care,HUL Face Wash,HUL,462,443.52,4,142
+10078,Bakery,Parle Croissant,Parle,367,242.22,34,169
+10079,Fruits,HUL Apple,HUL,111,69.93,37,135
+10080,Fruits,Local Apple,Local,242,188.76,22,160
+10081,Personal Care,Zepto Fresh Lotion,Zepto Fresh,79,60.04,24,295
+10082,Snacks,Amul Cookies,Amul,382,278.86,27,0
+10083,Frozen,Tata Frozen Fries,Tata,206,150.38,27,35
+10084,Bakery,ITC Croissant,ITC,359,333.87,7,153
+10085,Frozen,Parle Frozen Corn,Parle,187,140.25,25,151
+10086,Frozen,Tata Ice Cream,Tata,235,136.3,42,194
+10087,Dairy,Local Cheese,Local,174,130.5,25,280
+10088,Fruits,HUL Orange,HUL,127,92.71,27,296
+10089,Breakfast,Patanjali Muesli,Patanjali,246,177.12,28,109
+10090,Frozen,Britannia Frozen Pizza,Britannia,357,339.15,5,145
+10091,Frozen,ITC Frozen Fries,ITC,67,34.84,48,120
+10092,Beverages,Tata Cola,Tata,95,94.05,1,23
+10093,Snacks,Local Popcorn,Local,455,232.05,49,37
+10094,Household,Local Tissue,Local,119,65.45,45,196
+10095,Household,Tata Tissue,Tata,95,56.05,41,2
+10096,Vegetables,Tata Carrot,Tata,110,61.6,44,265
+10097,Household,Zepto Fresh Detergent,Zepto Fresh,147,136.71,7,233
+10098,Dairy,Zepto Fresh Butter,Zepto Fresh,306,189.72,38,162
+10099,Household,Zepto Fresh Air Freshener,Zepto Fresh,238,154.7,35,228
+10100,Dairy,Patanjali Butter,Patanjali,152,79.04,48,126
+10101,Beverages,Patanjali Energy Drink,Patanjali,340,289,15,140
+10102,Household,HUL Detergent,HUL,140,116.2,17,171
+10103,Bakery,Nestle Croissant,Nestle,90,81.9,9,118
+10104,Personal Care,Tata Soap,Tata,52,38.48,26,208
+10105,Bakery,Patanjali Croissant,Patanjali,232,225.04,3,105
+10106,Personal Care,Local Toothpaste,Local,376,372.24,1,294
+10107,Personal Care,Amul Toothpaste,Amul,200,162,19,199
+10108,Personal Care,Zepto Fresh Lotion,Zepto Fresh,429,265.98,38,112
+10109,Household,HUL Floor Cleaner,HUL,243,167.67,31,14
+10110,Personal Care,Parle Face Wash,Parle,390,351,10,239
+10111,Dairy,Zepto Fresh Cheese,Zepto Fresh,33,24.75,25,288
+10112,Fruits,Parle Apple,Parle,89,63.19,29,93
+10113,Fruits,Parle Orange,Parle,187,162.69,13,232
+10114,Bakery,Parle Bun,Parle,162,84.24,48,215
+10115,Beverages,Patanjali Juice,Patanjali,29,15.37,47,276
+10116,Fruits,Tata Orange,Tata,352,337.92,4,20
+10117,Fruits,Tata Banana,Tata,449,444.51,1,78
+10118,Snacks,Patanjali Nachos,Patanjali,362,336.66,7,288
+10119,Snacks,HUL Popcorn,HUL,412,317.24,23,85
+10120,Breakfast,Nestle Jam,Nestle,418,376.2,10,159
+10121,Vegetables,Amul Capsicum,Amul,495,400.95,19,294
+10122,Personal Care,Tata Toothpaste,Tata,58,36.54,37,124
+10123,Vegetables,Local Onion,Local,432,401.76,7,289
+10124,Fruits,Zepto Fresh Orange,Zepto Fresh,239,138.62,42,189
+10125,Vegetables,ITC Capsicum,ITC,26,19.24,26,250
+10126,Vegetables,ITC Carrot,ITC,345,244.95,29,78
+10127,Personal Care,Zepto Fresh Soap,Zepto Fresh,353,292.99,17,275
+10128,Household,Parle Tissue,Parle,442,238.68,46,137
+10129,Bakery,Nestle Cake,Nestle,162,116.64,28,124
+10130,Household,Local Air Freshener,Local,362,275.12,24,172
+10131,Fruits,ITC Mango,ITC,113,77.97,31,108
+10132,Bakery,ITC Bun,ITC,163,101.06,38,141
+10133,Frozen,Zepto Fresh Frozen Peas,Zepto Fresh,117,111.15,5,123
+10134,Personal Care,Zepto Fresh Toothpaste,Zepto Fresh,408,346.8,15,243
+10135,Household,Amul Tissue,Amul,67,54.94,18,113
+10136,Personal Care,HUL Soap,HUL,359,226.17,37,188
+10137,Household,Zepto Fresh Air Freshener,Zepto Fresh,196,143.08,27,281
+10138,Bakery,Patanjali Bun,Patanjali,158,127.98,19,128
+10139,Snacks,Tata Chips,Tata,181,168.33,7,274
+10140,Dairy,Tata Curd,Tata,398,278.6,30,141
+10141,Breakfast,Local Jam,Local,164,154.16,6,99
+10142,Beverages,ITC Cola,ITC,111,89.91,19,7
+10143,Frozen,HUL Ice Cream,HUL,43,41.71,3,283
+10144,Beverages,Patanjali Cola,Patanjali,72,72,0,293
+10145,Beverages,Patanjali Coffee,Patanjali,245,193.55,21,94
+10146,Fruits,Patanjali Orange,Patanjali,78,74.88,4,205
+10147,Household,Local Detergent,Local,342,194.94,43,27
+10148,Dairy,Local Curd,Local,175,166.25,5,127
+10149,Vegetables,Parle Capsicum,Parle,330,204.6,38,115
+10150,Frozen,Patanjali Frozen Pizza,Patanjali,485,349.2,28,152
+10151,Breakfast,HUL Peanut Butter,HUL,311,189.71,39,30
+10152,Breakfast,Tata Oats,Tata,340,295.8,13,135
+10153,Vegetables,Tata Potato,Tata,108,70.2,35,38
+10154,Dairy,Parle Milk,Parle,250,140,44,240
+10155,Beverages,Tata Juice,Tata,167,91.85,45,144
+10156,Household,Tata Detergent,Tata,493,414.12,16,101
+10157,Personal Care,Zepto Fresh Shampoo,Zepto Fresh,135,79.65,41,76
+10158,Beverages,Nestle Cola,Nestle,50,45,10,157
+10159,Breakfast,HUL Jam,HUL,244,226.92,7,239
+10160,Beverages,HUL Coffee,HUL,276,182.16,34,252
+10161,Household,Local Detergent,Local,40,29.2,27,165
+10162,Breakfast,Amul Muesli,Amul,66,56.76,14,294
+10163,Breakfast,HUL Oats,HUL,315,308.7,2,89
+10164,Household,Patanjali Air Freshener,Patanjali,489,405.87,17,92
+10165,Breakfast,Patanjali Peanut Butter,Patanjali,66,46.2,30,178
+10166,Personal Care,ITC Face Wash,ITC,363,341.22,6,82
+10167,Bakery,Patanjali Muffin,Patanjali,167,96.86,42,205
+10168,Frozen,Patanjali Frozen Peas,Patanjali,65,52,20,129
+10169,Bakery,Parle Bread,Parle,462,314.16,32,0
+10170,Frozen,Parle Frozen Pizza,Parle,47,41.36,12,265
+10171,Bakery,Patanjali Croissant,Patanjali,340,244.8,28,26
+10172,Snacks,Zepto Fresh Cookies,Zepto Fresh,87,71.34,18,224
+10173,Household,Amul Detergent,Amul,342,212.04,38,122
+10174,Dairy,Zepto Fresh Paneer,Zepto Fresh,27,17.55,35,208
+10175,Vegetables,Nestle Potato,Nestle,256,238.08,7,78
+10176,Household,Zepto Fresh Dishwash,Zepto Fresh,381,316.23,17,212
+10177,Household,Tata Tissue,Tata,253,164.45,35,74
+10178,Personal Care,Local Soap,Local,280,148.4,47,69
+10179,Vegetables,Parle Onion,Parle,194,97,50,259
+10180,Beverages,HUL Juice,HUL,391,316.71,19,300
+10181,Breakfast,Britannia Peanut Butter,Britannia,248,163.68,34,247
+10182,Bakery,Zepto Fresh Bun,Zepto Fresh,410,270.6,34,193
+10183,Household,Tata Dishwash,Tata,377,320.45,15,292
+10184,Personal Care,Parle Soap,Parle,42,33.6,20,242
+10185,Personal Care,Britannia Toothpaste,Britannia,273,267.54,2,64
+10186,Frozen,ITC Frozen Fries,ITC,465,437.1,6,225
+10187,Vegetables,Patanjali Capsicum,Patanjali,27,14.58,46,73
+10188,Personal Care,Nestle Soap,Nestle,260,130,50,135
+10189,Bakery,Parle Croissant,Parle,352,334.4,5,168
+10190,Frozen,ITC Frozen Pizza,ITC,340,187,45,249
+10191,Frozen,Local Frozen Peas,Local,55,46.75,15,147
+10192,Snacks,Parle Chips,Parle,70,36.4,48,51
+10193,Household,HUL Floor Cleaner,HUL,482,477.18,1,23
+10194,Bakery,HUL Bread,HUL,203,156.31,23,220
+10195,Dairy,Zepto Fresh Curd,Zepto Fresh,230,147.2,36,92
+10196,Dairy,Nestle Curd,Nestle,332,252.32,24,123
+10197,Household,Britannia Air Freshener,Britannia,138,97.98,29,130
+10198,Household,Amul Dishwash,Amul,480,340.8,29,147
+10199,Frozen,Nestle Ice Cream,Nestle,246,191.88,22,300
+10200,Beverages,HUL Coffee,HUL,253,204.93,19,101
+10201,Personal Care,Nestle Toothpaste,Nestle,141,107.16,24,292
+10202,Bakery,HUL Croissant,HUL,378,309.96,18,11
+10203,Personal Care,Amul Face Wash,Amul,309,176.13,43,25
+10204,Breakfast,HUL Peanut Butter,HUL,417,358.62,14,180
+10205,Snacks,Local Nachos,Local,148,84.36,43,70
+10206,Vegetables,HUL Tomato,HUL,423,304.56,28,17
+10207,Breakfast,Britannia Muesli,Britannia,66,54.12,18,167
+10208,Personal Care,Tata Soap,Tata,87,43.5,50,276
+10209,Bakery,Zepto Fresh Croissant,Zepto Fresh,487,404.21,17,84
+10210,Beverages,HUL Coffee,HUL,402,317.58,21,58
+10211,Household,Britannia Detergent,Britannia,406,349.16,14,203
+10212,Frozen,Nestle Frozen Corn,Nestle,424,318,25,7
+10213,Beverages,Nestle Energy Drink,Nestle,252,194.04,23,134
+10214,Breakfast,ITC Peanut Butter,ITC,75,42.75,43,119
+10215,Household,Local Detergent,Local,472,306.8,35,167
+10216,Breakfast,Nestle Cereal,Nestle,345,244.95,29,154
+10217,Personal Care,Britannia Shampoo,Britannia,43,42.14,2,155
+10218,Household,Nestle Detergent,Nestle,140,92.4,34,69
+10219,Personal Care,ITC Toothpaste,ITC,363,192.39,47,276
+10220,Personal Care,Britannia Lotion,Britannia,473,350.02,26,50
+10221,Household,Parle Air Freshener,Parle,500,415,17,16
+10222,Bakery,Patanjali Cake,Patanjali,247,209.95,15,185
+10223,Vegetables,Zepto Fresh Onion,Zepto Fresh,481,283.79,41,183
+10224,Fruits,HUL Mango,HUL,117,108.81,7,232
+10225,Vegetables,Local Potato,Local,30,29.1,3,170
+10226,Snacks,Local Nachos,Local,125,120,4,283
+10227,Snacks,Tata Crackers,Tata,436,374.96,14,168
+10228,Dairy,Amul Cheese,Amul,161,146.51,9,66
+10229,Frozen,Britannia Frozen Corn,Britannia,76,44.08,42,13
+10230,Dairy,ITC Milk,ITC,424,212,50,121
+10231,Breakfast,Amul Muesli,Amul,109,91.56,16,26
+10232,Dairy,Zepto Fresh Butter,Zepto Fresh,78,41.34,47,32
+10233,Household,ITC Tissue,ITC,282,177.66,37,55
+10234,Household,Tata Air Freshener,Tata,334,327.32,2,266
+10235,Beverages,Amul Coffee,Amul,51,35.7,30,205
+10236,Personal Care,Patanjali Shampoo,Patanjali,384,276.48,28,37
+10237,Vegetables,Local Onion,Local,95,91.2,4,64
+10238,Beverages,Local Energy Drink,Local,300,165,45,166
+10239,Personal Care,Zepto Fresh Lotion,Zepto Fresh,170,120.7,29,258
+10240,Breakfast,Nestle Peanut Butter,Nestle,426,238.56,44,58
+10241,Frozen,Parle Ice Cream,Parle,251,215.86,14,211
+10242,Bakery,Parle Muffin,Parle,232,125.28,46,48
+10243,Bakery,ITC Muffin,ITC,360,302.4,16,191
+10244,Dairy,Nestle Butter,Nestle,66,62.7,5,47
+10245,Personal Care,ITC Shampoo,ITC,435,400.2,8,284
+10246,Fruits,Zepto Fresh Grapes,Zepto Fresh,307,242.53,21,62
+10247,Personal Care,Parle Face Wash,Parle,464,250.56,46,26
+10248,Beverages,HUL Energy Drink,HUL,200,188,6,295
+10249,Frozen,Britannia Ice Cream,Britannia,356,249.2,30,114
+10250,Vegetables,Zepto Fresh Onion,Zepto Fresh,208,193.44,7,142
+10251,Breakfast,Parle Cereal,Parle,452,293.8,35,285
+10252,Fruits,HUL Grapes,HUL,34,30.26,11,139
+10253,Beverages,ITC Tea,ITC,23,20.47,11,73
+10254,Breakfast,Nestle Peanut Butter,Nestle,92,48.76,47,15
+10255,Vegetables,Tata Capsicum,Tata,212,156.88,26,232
+10256,Bakery,ITC Cake,ITC,179,96.66,46,166
+10257,Breakfast,Nestle Jam,Nestle,472,457.84,3,79
+10258,Dairy,Amul Cheese,Amul,365,346.75,5,139
+10259,Household,Patanjali Tissue,Patanjali,330,237.6,28,212
+10260,Beverages,Zepto Fresh Cola,Zepto Fresh,78,60.84,22,220
+10261,Vegetables,Local Onion,Local,269,180.23,33,157
+10262,Fruits,Parle Banana,Parle,326,316.22,3,3
+10263,Snacks,Tata Cookies,Tata,412,379.04,8,130
+10264,Beverages,Nestle Tea,Nestle,23,15.87,31,220
+10265,Dairy,Parle Curd,Parle,292,160.6,45,117
+10266,Frozen,ITC Frozen Fries,ITC,56,42,25,21
+10267,Personal Care,Patanjali Shampoo,Patanjali,491,471.36,4,160
+10268,Breakfast,Local Peanut Butter,Local,227,124.85,45,213
+10269,Beverages,Parle Juice,Parle,30,24,20,87
+10270,Breakfast,ITC Peanut Butter,ITC,65,47.45,27,54
+10271,Snacks,Local Popcorn,Local,225,150.75,33,40
+10272,Personal Care,ITC Face Wash,ITC,133,105.07,21,86
+10273,Vegetables,Nestle Capsicum,Nestle,291,197.88,32,99
+10274,Bakery,Britannia Bun,Britannia,140,131.6,6,74
+10275,Beverages,Britannia Cola,Britannia,328,298.48,9,38
+10276,Dairy,Patanjali Butter,Patanjali,406,259.84,36,296
+10277,Household,Local Air Freshener,Local,185,111,40,161
+10278,Dairy,Nestle Butter,Nestle,260,187.2,28,155
+10279,Beverages,Amul Energy Drink,Amul,200,136,32,37
+10280,Beverages,Patanjali Coffee,Patanjali,39,37.83,3,188
+10281,Beverages,Nestle Juice,Nestle,334,207.08,38,259
+10282,Personal Care,Local Toothpaste,Local,303,151.5,50,21
+10283,Household,Tata Air Freshener,Tata,184,114.08,38,243
+10284,Frozen,Amul Ice Cream,Amul,250,235,6,175
+10285,Vegetables,Britannia Capsicum,Britannia,40,34,15,224
+10286,Household,Zepto Fresh Air Freshener,Zepto Fresh,332,298.8,10,186
+10287,Bakery,Parle Bun,Parle,229,116.79,49,173
+10288,Breakfast,ITC Oats,ITC,53,41.87,21,48
+10289,Frozen,HUL Frozen Pizza,HUL,149,80.46,46,76
+10290,Bakery,Local Bread,Local,359,326.69,9,179
+10291,Beverages,Britannia Coffee,Britannia,324,178.2,45,43
+10292,Beverages,Parle Energy Drink,Parle,349,174.5,50,168
+10293,Dairy,Nestle Cheese,Nestle,350,203,42,216
+10294,Frozen,Amul Frozen Corn,Amul,205,166.05,19,92
+10295,Snacks,Patanjali Cookies,Patanjali,118,101.48,14,70
+10296,Dairy,HUL Milk,HUL,452,226,50,51
+10297,Frozen,Zepto Fresh Frozen Fries,Zepto Fresh,39,22.62,42,172
+10298,Breakfast,Local Cereal,Local,212,192.92,9,83
+10299,Dairy,Britannia Cheese,Britannia,389,280.08,28,22
+10300,Personal Care,Tata Face Wash,Tata,247,150.67,39,145
+10301,Household,Zepto Fresh Floor Cleaner,Zepto Fresh,142,115.02,19,240
+10302,Snacks,Local Cookies,Local,245,173.95,29,144
+10303,Personal Care,Zepto Fresh Lotion,Zepto Fresh,234,210.6,10,102
+10304,Breakfast,HUL Cereal,HUL,46,27.14,41,246
+10305,Bakery,Nestle Croissant,Nestle,384,257.28,33,63
+10306,Beverages,Britannia Juice,Britannia,159,114.48,28,262
+10307,Dairy,Nestle Butter,Nestle,486,417.96,14,230
+10308,Bakery,Parle Bread,Parle,47,35.25,25,257
+10309,Bakery,Parle Cake,Parle,61,46.97,23,114
+10310,Fruits,Nestle Orange,Nestle,449,246.95,45,171
+10311,Dairy,Amul Curd,Amul,166,116.2,30,71
+10312,Household,Local Tissue,Local,22,20.9,5,9
+10313,Beverages,Britannia Cola,Britannia,300,162,46,270
+10314,Personal Care,HUL Shampoo,HUL,141,114.21,19,62
+10315,Fruits,Parle Banana,Parle,347,173.5,50,234
+10316,Vegetables,Patanjali Tomato,Patanjali,325,214.5,34,8
+10317,Frozen,Tata Frozen Fries,Tata,387,352.17,9,149
+10318,Personal Care,Local Shampoo,Local,200,170,15,292
+10319,Personal Care,Nestle Soap,Nestle,288,221.76,23,34
+10320,Frozen,Zepto Fresh Frozen Fries,Zepto Fresh,422,286.96,32,283
+10321,Fruits,Patanjali Mango,Patanjali,42,25.2,40,198
+10322,Bakery,Amul Bun,Amul,202,101,50,34
+10323,Bakery,Nestle Cake,Nestle,415,261.45,37,170
+10324,Dairy,ITC Milk,ITC,299,236.21,21,89
+10325,Household,Britannia Tissue,Britannia,435,400.2,8,32
+10326,Household,HUL Detergent,HUL,123,120.54,2,102
+10327,Fruits,HUL Orange,HUL,283,212.25,25,278
+10328,Household,Amul Dishwash,Amul,405,238.95,41,97
+10329,Beverages,Amul Tea,Amul,463,273.17,41,169
+10330,Beverages,ITC Juice,ITC,243,182.25,25,225
+10331,Personal Care,Britannia Face Wash,Britannia,274,153.44,44,254
+10332,Bakery,HUL Croissant,HUL,430,408.5,5,217
+10333,Vegetables,Local Carrot,Local,441,392.49,11,279
+10334,Beverages,Nestle Tea,Nestle,60,48,20,151
+10335,Beverages,Local Coffee,Local,387,282.51,27,85
+10336,Household,Patanjali Dishwash,Patanjali,41,22.14,46,180
+10337,Breakfast,HUL Peanut Butter,HUL,347,173.5,50,29
+10338,Vegetables,ITC Carrot,ITC,282,149.46,47,81
+10339,Fruits,Local Banana,Local,367,183.5,50,224
+10340,Fruits,Nestle Banana,Nestle,140,71.4,49,187
+10341,Bakery,Local Muffin,Local,36,22.32,38,78
+10342,Household,ITC Dishwash,ITC,247,128.44,48,39
+10343,Breakfast,Zepto Fresh Cereal,Zepto Fresh,207,155.25,25,160
+10344,Beverages,Nestle Cola,Nestle,33,17.49,47,95
+10345,Household,Parle Air Freshener,Parle,487,316.55,35,60
+10346,Beverages,Patanjali Tea,Patanjali,129,78.69,39,146
+10347,Household,Nestle Floor Cleaner,Nestle,89,85.44,4,231
+10348,Dairy,Nestle Butter,Nestle,434,247.38,43,163
+10349,Bakery,Zepto Fresh Bread,Zepto Fresh,297,243.54,18,153
+10350,Dairy,ITC Curd,ITC,280,240.8,14,62
+10351,Snacks,Tata Nachos,Tata,424,292.56,31,13
+10352,Bakery,Local Croissant,Local,208,147.68,29,282
+10353,Dairy,Nestle Cheese,Nestle,53,42.93,19,203
+10354,Household,Parle Air Freshener,Parle,413,305.62,26,294
+10355,Vegetables,ITC Potato,ITC,348,334.08,4,230
+10356,Household,ITC Air Freshener,ITC,85,43.35,49,282
+10357,Breakfast,Britannia Cereal,Britannia,241,163.88,32,28
+10358,Vegetables,Britannia Capsicum,Britannia,175,157.5,10,82
+10359,Bakery,ITC Cake,ITC,285,233.7,18,40
+10360,Beverages,Zepto Fresh Cola,Zepto Fresh,160,147.2,8,155
+10361,Breakfast,Nestle Jam,Nestle,277,163.43,41,86
+10362,Breakfast,Britannia Jam,Britannia,107,62.06,42,172
+10363,Breakfast,Amul Oats,Amul,61,59.78,2,295
+10364,Beverages,Local Cola,Local,233,142.13,39,15
+10365,Household,HUL Air Freshener,HUL,348,281.88,19,247
+10366,Snacks,HUL Popcorn,HUL,252,241.92,4,30
+10367,Dairy,Parle Butter,Parle,267,189.57,29,104
+10368,Bakery,Britannia Croissant,Britannia,180,99,45,163
+10369,Bakery,Britannia Muffin,Britannia,409,314.93,23,263
+10370,Frozen,ITC Frozen Peas,ITC,143,101.53,29,62
+10371,Beverages,Tata Coffee,Tata,92,86.48,6,25
+10372,Beverages,Local Coffee,Local,234,198.9,15,81
+10373,Bakery,ITC Croissant,ITC,117,60.84,48,81
+10374,Household,Patanjali Air Freshener,Patanjali,275,222.75,19,254
+10375,Fruits,Parle Apple,Parle,278,197.38,29,123
+10376,Snacks,ITC Crackers,ITC,44,42.68,3,144
+10377,Household,Patanjali Air Freshener,Patanjali,166,109.56,34,4
+10378,Vegetables,Britannia Carrot,Britannia,471,395.64,16,187
+10379,Personal Care,Amul Face Wash,Amul,225,218.25,3,291
+10380,Frozen,ITC Ice Cream,ITC,303,248.46,18,37
+10381,Personal Care,Patanjali Lotion,Patanjali,411,267.15,35,143
+10382,Breakfast,Nestle Jam,Nestle,85,79.9,6,201
+10383,Bakery,Zepto Fresh Bun,Zepto Fresh,500,385,23,73
+10384,Snacks,Zepto Fresh Crackers,Zepto Fresh,225,153,32,20
+10385,Fruits,Britannia Apple,Britannia,385,304.15,21,242
+10386,Frozen,Britannia Frozen Pizza,Britannia,330,224.4,32,71
+10387,Bakery,ITC Croissant,ITC,103,77.25,25,153
+10388,Breakfast,Zepto Fresh Muesli,Zepto Fresh,444,301.92,32,272
+10389,Household,HUL Air Freshener,HUL,263,260.37,1,188
+10390,Bakery,Parle Bread,Parle,318,257.58,19,13
+10391,Breakfast,HUL Peanut Butter,HUL,355,177.5,50,296
+10392,Breakfast,Amul Cereal,Amul,318,222.6,30,87
+10393,Frozen,Parle Frozen Fries,Parle,95,54.15,43,124
+10394,Fruits,Nestle Grapes,Nestle,117,115.83,1,225
+10395,Bakery,Britannia Muffin,Britannia,231,129.36,44,104
+10396,Personal Care,Local Lotion,Local,491,343.7,30,31
+10397,Dairy,Tata Cheese,Tata,307,245.6,20,244
+10398,Frozen,ITC Frozen Pizza,ITC,108,76.68,29,272
+10399,Bakery,ITC Croissant,ITC,366,186.66,49,135
+10400,Breakfast,Tata Peanut Butter,Tata,146,121.18,17,285
+10401,Beverages,HUL Cola,HUL,414,339.48,18,106
+10402,Household,Patanjali Dishwash,Patanjali,198,128.7,35,140
+10403,Beverages,Local Juice,Local,366,241.56,34,194
+10404,Personal Care,Britannia Face Wash,Britannia,168,164.64,2,147
+10405,Vegetables,Patanjali Onion,Patanjali,355,298.2,16,245
+10406,Snacks,Zepto Fresh Nachos,Zepto Fresh,158,102.7,35,139
+10407,Dairy,Local Milk,Local,399,251.37,37,122
+10408,Snacks,Zepto Fresh Chips,Zepto Fresh,135,81,40,119
+10409,Fruits,Parle Apple,Parle,189,103.95,45,241
+10410,Vegetables,Amul Potato,Amul,301,270.9,10,208
+10411,Household,Tata Tissue,Tata,407,333.74,18,164
+10412,Beverages,Nestle Juice,Nestle,353,225.92,36,118
+10413,Frozen,Britannia Frozen Peas,Britannia,233,207.37,11,18
+10414,Personal Care,Britannia Toothpaste,Britannia,499,264.47,47,148
+10415,Fruits,HUL Apple,HUL,310,192.2,38,54
+10416,Bakery,Patanjali Bun,Patanjali,348,229.68,34,268
+10417,Household,Zepto Fresh Floor Cleaner,Zepto Fresh,259,214.97,17,98
+10418,Vegetables,Britannia Onion,Britannia,394,279.74,29,131
+10419,Dairy,ITC Milk,ITC,424,347.68,18,290
+10420,Snacks,Local Nachos,Local,458,274.8,40,207
+10421,Personal Care,ITC Lotion,ITC,64,48,25,48
+10422,Dairy,Patanjali Curd,Patanjali,185,157.25,15,3
+10423,Beverages,Tata Coffee,Tata,248,128.96,48,136
+10424,Bakery,Local Bun,Local,390,249.6,36,5
+10425,Beverages,Tata Tea,Tata,51,29.58,42,60
+10426,Household,Britannia Dishwash,Britannia,227,129.39,43,257
+10427,Beverages,HUL Juice,HUL,208,126.88,39,113
+10428,Snacks,Patanjali Nachos,Patanjali,98,69.58,29,191
+10429,Personal Care,Patanjali Lotion,Patanjali,407,268.62,34,111
+10430,Snacks,Nestle Crackers,Nestle,289,208.08,28,270
+10431,Bakery,Local Bread,Local,77,74.69,3,280
+10432,Frozen,Local Ice Cream,Local,294,267.54,9,84
+10433,Bakery,Patanjali Croissant,Patanjali,79,45.03,43,105
+10434,Breakfast,Nestle Peanut Butter,Nestle,480,326.4,32,228
+10435,Fruits,Britannia Mango,Britannia,282,208.68,26,233
+10436,Breakfast,Zepto Fresh Oats,Zepto Fresh,256,145.92,43,157
+10437,Fruits,HUL Mango,HUL,438,438,0,111
+10438,Breakfast,Amul Oats,Amul,236,184.08,22,32
+10439,Frozen,Nestle Frozen Peas,Nestle,498,348.6,30,16
+10440,Beverages,Britannia Coffee,Britannia,413,379.96,8,215
+10441,Bakery,Patanjali Muffin,Patanjali,465,353.4,24,192
+10442,Vegetables,Britannia Capsicum,Britannia,354,276.12,22,60
+10443,Dairy,Parle Cheese,Parle,290,266.8,8,114
+10444,Fruits,HUL Apple,HUL,257,146.49,43,278
+10445,Personal Care,Parle Lotion,Parle,441,379.26,14,126
+10446,Household,Britannia Dishwash,Britannia,161,141.68,12,57
+10447,Fruits,Local Mango,Local,412,407.88,1,123
+10448,Snacks,Nestle Chips,Nestle,324,317.52,2,228
+10449,Breakfast,Tata Oats,Tata,399,391.02,2,205
+10450,Household,Zepto Fresh Floor Cleaner,Zepto Fresh,131,68.12,48,28
+10451,Dairy,HUL Cheese,HUL,139,75.06,46,294
+10452,Bakery,Local Croissant,Local,415,236.55,43,164
+10453,Snacks,Britannia Cookies,Britannia,358,239.86,33,113
+10454,Personal Care,HUL Face Wash,HUL,51,33.15,35,89
+10455,Personal Care,Patanjali Lotion,Patanjali,44,34.32,22,195
+10456,Frozen,Parle Frozen Corn,Parle,229,208.39,9,153
+10457,Personal Care,Zepto Fresh Soap,Zepto Fresh,262,222.7,15,115
+10458,Beverages,Patanjali Cola,Patanjali,488,473.36,3,287
+10459,Personal Care,Zepto Fresh Toothpaste,Zepto Fresh,291,267.72,8,198
+10460,Snacks,Tata Cookies,Tata,189,111.51,41,40
+10461,Household,Nestle Dishwash,Nestle,294,158.76,46,97
+10462,Fruits,Parle Orange,Parle,364,225.68,38,20
+10463,Vegetables,Local Potato,Local,390,226.2,42,286
+10464,Snacks,Tata Popcorn,Tata,465,367.35,21,155
+10465,Fruits,Tata Banana,Tata,399,371.07,7,245
+10466,Snacks,Tata Crackers,Tata,223,189.55,15,282
+10467,Bakery,Parle Bun,Parle,258,170.28,34,183
+10468,Beverages,ITC Tea,ITC,282,194.58,31,238
+10469,Vegetables,ITC Carrot,ITC,488,424.56,13,189
+10470,Bakery,Amul Muffin,Amul,308,264.88,14,74
+10471,Fruits,Zepto Fresh Orange,Zepto Fresh,498,313.74,37,296
+10472,Personal Care,Britannia Face Wash,Britannia,120,94.8,21,117
+10473,Personal Care,Tata Lotion,Tata,275,178.75,35,172
+10474,Beverages,Patanjali Coffee,Patanjali,255,229.5,10,180
+10475,Dairy,Zepto Fresh Curd,Zepto Fresh,270,240.3,11,277
+10476,Fruits,Amul Grapes,Amul,449,431.04,4,24
+10477,Fruits,Britannia Mango,Britannia,451,270.6,40,118
+10478,Vegetables,Amul Potato,Amul,131,89.08,32,233
+10479,Bakery,Local Bread,Local,346,200.68,42,247
+10480,Household,Amul Detergent,Amul,292,189.8,35,210
+10481,Fruits,Zepto Fresh Apple,Zepto Fresh,389,322.87,17,274
+10482,Beverages,Zepto Fresh Juice,Zepto Fresh,436,244.16,44,220
+10483,Dairy,Nestle Milk,Nestle,288,262.08,9,123
+10484,Snacks,Zepto Fresh Crackers,Zepto Fresh,149,116.22,22,136
+10485,Personal Care,ITC Shampoo,ITC,227,161.17,29,289
+10486,Snacks,HUL Nachos,HUL,370,351.5,5,16
+10487,Vegetables,Parle Carrot,Parle,213,138.45,35,243
+10488,Fruits,Britannia Apple,Britannia,62,42.78,31,222
+10489,Bakery,Nestle Croissant,Nestle,478,320.26,33,21
+10490,Snacks,Local Nachos,Local,263,218.29,17,23
+10491,Vegetables,Zepto Fresh Onion,Zepto Fresh,308,178.64,42,16
+10492,Dairy,Amul Paneer,Amul,126,79.38,37,73
+10493,Personal Care,HUL Shampoo,HUL,103,65.92,36,123
+10494,Breakfast,Zepto Fresh Peanut Butter,Zepto Fresh,189,143.64,24,71
+10495,Vegetables,ITC Capsicum,ITC,47,44.18,6,223
+10496,Snacks,ITC Chips,ITC,329,167.79,49,203
+10497,Bakery,HUL Bread,HUL,421,303.12,28,251
+10498,Snacks,Zepto Fresh Cookies,Zepto Fresh,212,154.76,27,95
+10499,Breakfast,Nestle Peanut Butter,Nestle,415,253.15,39,151
+10500,Snacks,Nestle Chips,Nestle,157,142.87,9,194
+10501,Dairy,ITC Butter,ITC,204,191.76,6,46
+10502,Fruits,Patanjali Orange,Patanjali,204,106.08,48,138
+10503,Vegetables,Nestle Potato,Nestle,115,83.95,27,229
+10504,Frozen,Zepto Fresh Frozen Fries,Zepto Fresh,228,214.32,6,13
+10505,Vegetables,Zepto Fresh Onion,Zepto Fresh,67,41.54,38,166
+10506,Personal Care,HUL Shampoo,HUL,231,175.56,24,43
+10507,Frozen,Local Ice Cream,Local,286,257.4,10,194
+10508,Dairy,HUL Curd,HUL,174,144.42,17,252
+10509,Dairy,Britannia Milk,Britannia,242,200.86,17,215
+10510,Beverages,Nestle Coffee,Nestle,204,171.36,16,126
+10511,Household,Local Air Freshener,Local,120,85.2,29,54
+10512,Dairy,Amul Paneer,Amul,222,175.38,21,194
+10513,Bakery,ITC Muffin,ITC,240,141.6,41,69
+10514,Beverages,Local Tea,Local,375,330,12,245
+10515,Bakery,Parle Cake,Parle,183,150.06,18,251
+10516,Breakfast,ITC Cereal,ITC,212,175.96,17,201
+10517,Bakery,Local Bread,Local,122,76.86,37,279
+10518,Dairy,Amul Cheese,Amul,392,278.32,29,107
+10519,Household,Nestle Dishwash,Nestle,439,219.5,50,209
+10520,Household,HUL Floor Cleaner,HUL,143,120.12,16,78
+10521,Personal Care,Nestle Toothpaste,Nestle,249,154.38,38,245
+10522,Breakfast,Zepto Fresh Peanut Butter,Zepto Fresh,279,156.24,44,214
+10523,Frozen,ITC Frozen Peas,ITC,379,250.14,34,43
+10524,Vegetables,ITC Potato,ITC,105,61.95,41,22
+10525,Breakfast,ITC Peanut Butter,ITC,427,311.71,27,54
+10526,Fruits,HUL Apple,HUL,133,90.44,32,265
+10527,Frozen,Local Frozen Fries,Local,133,95.76,28,191
+10528,Personal Care,Local Toothpaste,Local,373,253.64,32,77
+10529,Bakery,Patanjali Bread,Patanjali,73,59.86,18,212
+10530,Vegetables,Britannia Tomato,Britannia,198,160.38,19,175
+10531,Household,Zepto Fresh Floor Cleaner,Zepto Fresh,267,208.26,22,243
+10532,Vegetables,Patanjali Carrot,Patanjali,183,175.68,4,153
+10533,Fruits,Amul Apple,Amul,454,358.66,21,55
+10534,Dairy,Zepto Fresh Curd,Zepto Fresh,109,70.85,35,81
+10535,Bakery,Parle Croissant,Parle,256,220.16,14,207
+10536,Dairy,Parle Curd,Parle,222,219.78,1,101
+10537,Household,Parle Air Freshener,Parle,219,219,0,109
+10538,Snacks,Nestle Cookies,Nestle,315,296.1,6,274
+10539,Dairy,ITC Paneer,ITC,120,85.2,29,58
+10540,Beverages,Zepto Fresh Coffee,Zepto Fresh,347,277.6,20,198
+10541,Breakfast,Local Peanut Butter,Local,78,60.84,22,180
+10542,Household,Britannia Air Freshener,Britannia,436,248.52,43,152
+10543,Breakfast,Nestle Jam,Nestle,364,334.88,8,160
+10544,Vegetables,HUL Potato,HUL,79,70.31,11,191
+10545,Dairy,Parle Cheese,Parle,234,145.08,38,70
+10546,Breakfast,Parle Peanut Butter,Parle,115,79.35,31,275
+10547,Dairy,Britannia Cheese,Britannia,270,221.4,18,71
+10548,Dairy,Patanjali Paneer,Patanjali,337,326.89,3,183
+10549,Fruits,Britannia Mango,Britannia,119,90.44,24,287
+10550,Frozen,Parle Frozen Pizza,Parle,370,255.3,31,212
+10551,Household,Britannia Tissue,Britannia,62,39.68,36,15
+10552,Snacks,Amul Cookies,Amul,160,137.6,14,275
+10553,Beverages,Patanjali Cola,Patanjali,309,163.77,47,253
+10554,Frozen,Nestle Frozen Fries,Nestle,313,291.09,7,137
+10555,Frozen,Zepto Fresh Frozen Corn,Zepto Fresh,441,229.32,48,21
+10556,Household,Tata Air Freshener,Tata,237,222.78,6,126
+10557,Beverages,Patanjali Juice,Patanjali,154,120.12,22,44
+10558,Household,Tata Detergent,Tata,127,67.31,47,179
+10559,Breakfast,Britannia Peanut Butter,Britannia,335,308.2,8,105
+10560,Snacks,Local Chips,Local,199,131.34,34,143
+10561,Breakfast,Britannia Jam,Britannia,185,101.75,45,149
+10562,Beverages,HUL Energy Drink,HUL,459,312.12,32,48
+10563,Dairy,Amul Butter,Amul,161,94.99,41,64
+10564,Dairy,Britannia Curd,Britannia,384,307.2,20,126
+10565,Personal Care,Britannia Toothpaste,Britannia,315,189,40,137
+10566,Personal Care,Patanjali Toothpaste,Patanjali,58,34.8,40,47
+10567,Personal Care,HUL Lotion,HUL,375,288.75,23,232
+10568,Household,Local Dishwash,Local,21,10.71,49,47
+10569,Household,Nestle Dishwash,Nestle,427,281.82,34,203
+10570,Snacks,Tata Popcorn,Tata,273,226.59,17,165
+10571,Beverages,Zepto Fresh Tea,Zepto Fresh,315,289.8,8,289
+10572,Household,Amul Dishwash,Amul,43,40.42,6,235
+10573,Fruits,Britannia Apple,Britannia,245,173.95,29,0
+10574,Personal Care,Britannia Soap,Britannia,471,277.89,41,154
+10575,Dairy,Nestle Paneer,Nestle,355,273.35,23,128
+10576,Vegetables,Britannia Onion,Britannia,46,34.5,25,156
+10577,Snacks,Nestle Popcorn,Nestle,380,357.2,6,0
+10578,Snacks,Nestle Popcorn,Nestle,87,54.81,37,115
+10579,Frozen,Amul Frozen Pizza,Amul,24,13.44,44,175
+10580,Vegetables,Britannia Carrot,Britannia,264,253.44,4,117
+10581,Personal Care,Nestle Shampoo,Nestle,72,57.6,20,188
+10582,Beverages,Parle Cola,Parle,416,216.32,48,68
+10583,Dairy,Zepto Fresh Milk,Zepto Fresh,308,308,0,84
+10584,Household,Tata Dishwash,Tata,341,180.73,47,77
+10585,Personal Care,Patanjali Lotion,Patanjali,460,400.2,13,44
+10586,Vegetables,Nestle Potato,Nestle,321,173.34,46,196
+10587,Bakery,ITC Muffin,ITC,425,391,8,126
+10588,Beverages,Tata Juice,Tata,303,187.86,38,145
+10589,Fruits,Tata Orange,Tata,285,176.7,38,260
+10590,Snacks,HUL Popcorn,HUL,350,339.5,3,122
+10591,Household,Nestle Tissue,Nestle,143,98.67,31,36
+10592,Frozen,ITC Frozen Peas,ITC,498,398.4,20,67
+10593,Personal Care,Parle Lotion,Parle,207,136.62,34,88
+10594,Household,Amul Detergent,Amul,320,307.2,4,7
+10595,Beverages,Amul Cola,Amul,492,477.24,3,203
+10596,Frozen,Zepto Fresh Frozen Corn,Zepto Fresh,412,304.88,26,216
+10597,Personal Care,Zepto Fresh Shampoo,Zepto Fresh,295,179.95,39,78
+10598,Beverages,HUL Juice,HUL,60,40.8,32,104
+10599,Dairy,ITC Cheese,ITC,220,138.6,37,33
+10600,Beverages,Tata Coffee,Tata,49,41.65,15,44
+10601,Personal Care,Patanjali Shampoo,Patanjali,333,206.46,38,28
+10602,Beverages,Nestle Cola,Nestle,26,14.3,45,70
+10603,Fruits,Patanjali Banana,Patanjali,197,131.99,33,264
+10604,Beverages,ITC Cola,ITC,84,44.52,47,137
+10605,Vegetables,ITC Tomato,ITC,433,316.09,27,139
+10606,Frozen,HUL Frozen Peas,HUL,384,245.76,36,39
+10607,Household,Zepto Fresh Tissue,Zepto Fresh,204,197.88,3,255
+10608,Breakfast,ITC Cereal,ITC,100,84,16,52
+10609,Breakfast,Tata Oats,Tata,399,271.32,32,1
+10610,Fruits,Tata Apple,Tata,43,30.1,30,186
+10611,Personal Care,Britannia Soap,Britannia,496,486.08,2,283
+10612,Personal Care,ITC Soap,ITC,147,108.78,26,163
+10613,Beverages,Local Juice,Local,210,195.3,7,257
+10614,Fruits,Tata Banana,Tata,431,288.77,33,23
+10615,Personal Care,Patanjali Shampoo,Patanjali,463,379.66,18,159
+10616,Bakery,Zepto Fresh Bread,Zepto Fresh,253,253,0,188
+10617,Snacks,Local Cookies,Local,421,341.01,19,124
+10618,Household,Local Dishwash,Local,272,138.72,49,100
+10619,Frozen,Britannia Ice Cream,Britannia,23,17.02,26,12
+10620,Snacks,ITC Crackers,ITC,345,193.2,44,4
+10621,Bakery,Parle Bread,Parle,454,240.62,47,157
+10622,Vegetables,Zepto Fresh Potato,Zepto Fresh,141,104.34,26,251
+10623,Fruits,HUL Banana,HUL,67,65.66,2,118
+10624,Frozen,ITC Frozen Pizza,ITC,254,134.62,47,43
+10625,Breakfast,Zepto Fresh Oats,Zepto Fresh,88,52.8,40,201
+10626,Vegetables,Local Capsicum,Local,51,37.23,27,66
+10627,Snacks,HUL Cookies,HUL,455,364,20,201
+10628,Bakery,Patanjali Bun,Patanjali,159,136.74,14,38
+10629,Snacks,Local Nachos,Local,75,68.25,9,54
+10630,Dairy,Patanjali Butter,Patanjali,180,133.2,26,61
+10631,Frozen,Tata Frozen Corn,Tata,251,203.31,19,237
+10632,Beverages,Nestle Juice,Nestle,100,57,43,155
+10633,Breakfast,Tata Oats,Tata,447,357.6,20,75
+10634,Vegetables,ITC Potato,ITC,222,150.96,32,25
+10635,Beverages,Britannia Tea,Britannia,35,26.25,25,231
+10636,Frozen,Tata Frozen Fries,Tata,68,48.28,29,52
+10637,Dairy,Amul Milk,Amul,51,26.01,49,113
+10638,Dairy,Parle Curd,Parle,210,119.7,43,43
+10639,Breakfast,HUL Jam,HUL,489,469.44,4,11
+10640,Vegetables,Patanjali Potato,Patanjali,434,399.28,8,47
+10641,Bakery,Amul Bread,Amul,256,248.32,3,86
+10642,Breakfast,Parle Peanut Butter,Parle,274,271.26,1,195
+10643,Personal Care,ITC Soap,ITC,129,114.81,11,140
+10644,Beverages,Britannia Coffee,Britannia,37,22.57,39,125
+10645,Beverages,Parle Coffee,Parle,471,306.15,35,245
+10646,Fruits,HUL Apple,HUL,216,198.72,8,214
+10647,Snacks,Tata Crackers,Tata,342,225.72,34,9
+10648,Personal Care,Patanjali Face Wash,Patanjali,298,149,50,248
+10649,Bakery,Zepto Fresh Croissant,Zepto Fresh,184,139.84,24,138
+10650,Dairy,ITC Milk,ITC,325,279.5,14,15
+10651,Beverages,Patanjali Juice,Patanjali,291,226.98,22,299
+10652,Snacks,Nestle Nachos,Nestle,146,84.68,42,123
+10653,Beverages,Amul Energy Drink,Amul,411,353.46,14,294
+10654,Personal Care,Britannia Face Wash,Britannia,110,93.5,15,162
+10655,Bakery,Amul Croissant,Amul,380,212.8,44,180
+10656,Breakfast,Britannia Jam,Britannia,308,271.04,12,252
+10657,Frozen,Britannia Frozen Corn,Britannia,271,265.58,2,46
+10658,Fruits,Local Banana,Local,132,130.68,1,269
+10659,Household,ITC Detergent,ITC,489,298.29,39,103
+10660,Dairy,Britannia Paneer,Britannia,490,392,20,30
+10661,Fruits,Local Banana,Local,380,345.8,9,56
+10662,Frozen,Nestle Frozen Corn,Nestle,211,116.05,45,202
+10663,Breakfast,ITC Oats,ITC,174,139.2,20,69
+10664,Dairy,Patanjali Butter,Patanjali,352,281.6,20,89
+10665,Frozen,ITC Frozen Fries,ITC,134,77.72,42,89
+10666,Personal Care,HUL Face Wash,HUL,85,75.65,11,0
+10667,Breakfast,Local Peanut Butter,Local,36,32.04,11,162
+10668,Breakfast,Local Cereal,Local,73,50.37,31,72
+10669,Bakery,Tata Bread,Tata,197,157.6,20,85
+10670,Vegetables,Patanjali Onion,Patanjali,25,21,16,107
+10671,Snacks,ITC Chips,ITC,151,75.5,50,55
+10672,Fruits,Parle Apple,Parle,244,131.76,46,214
+10673,Dairy,Patanjali Butter,Patanjali,471,357.96,24,179
+10674,Frozen,Nestle Frozen Pizza,Nestle,444,310.8,30,295
+10675,Snacks,Patanjali Nachos,Patanjali,57,55.86,2,150
+10676,Fruits,HUL Orange,HUL,73,70.08,4,175
+10677,Dairy,Britannia Butter,Britannia,394,378.24,4,280
+10678,Vegetables,Local Onion,Local,334,233.8,30,15
+10679,Personal Care,Local Soap,Local,475,346.75,27,80
+10680,Fruits,ITC Apple,ITC,125,110,12,209
+10681,Frozen,HUL Frozen Fries,HUL,358,293.56,18,152
+10682,Snacks,Amul Chips,Amul,221,141.44,36,281
+10683,Household,Amul Floor Cleaner,Amul,204,204,0,218
+10684,Vegetables,Local Onion,Local,265,233.2,12,49
+10685,Fruits,Britannia Banana,Britannia,346,283.72,18,41
+10686,Household,HUL Detergent,HUL,421,315.75,25,241
+10687,Household,Nestle Dishwash,Nestle,348,229.68,34,198
+10688,Dairy,Parle Paneer,Parle,209,186.01,11,228
+10689,Fruits,Patanjali Orange,Patanjali,258,216.72,16,115
+10690,Beverages,Amul Energy Drink,Amul,97,50.44,48,49
+10691,Vegetables,Zepto Fresh Onion,Zepto Fresh,231,120.12,48,116
+10692,Frozen,Parle Frozen Peas,Parle,439,294.13,33,214
+10693,Frozen,Local Frozen Pizza,Local,471,400.35,15,243
+10694,Beverages,Parle Juice,Parle,482,265.1,45,17
+10695,Frozen,Zepto Fresh Frozen Fries,Zepto Fresh,429,274.56,36,75
+10696,Vegetables,Britannia Carrot,Britannia,105,91.35,13,98
+10697,Dairy,Parle Milk,Parle,60,34.2,43,222
+10698,Snacks,Local Nachos,Local,152,121.6,20,34
+10699,Vegetables,Zepto Fresh Carrot,Zepto Fresh,223,144.95,35,166
+10700,Beverages,Patanjali Energy Drink,Patanjali,489,489,0,300
+10701,Frozen,Nestle Frozen Pizza,Nestle,232,211.12,9,75
+10702,Breakfast,Local Jam,Local,408,383.52,6,54
+10703,Breakfast,HUL Oats,HUL,464,306.24,34,176
+10704,Personal Care,Parle Face Wash,Parle,355,244.95,31,292
+10705,Breakfast,Amul Peanut Butter,Amul,108,89.64,17,206
+10706,Dairy,Local Cheese,Local,368,206.08,44,205
+10707,Fruits,ITC Mango,ITC,373,317.05,15,25
+10708,Household,ITC Dishwash,ITC,30,23.7,21,155
+10709,Beverages,Patanjali Tea,Patanjali,459,257.04,44,50
+10710,Snacks,HUL Nachos,HUL,400,288,28,164
+10711,Beverages,Local Coffee,Local,350,332.5,5,96
+10712,Household,Parle Floor Cleaner,Parle,399,275.31,31,264
+10713,Bakery,Zepto Fresh Bread,Zepto Fresh,425,382.5,10,33
+10714,Beverages,Parle Energy Drink,Parle,89,45.39,49,268
+10715,Breakfast,Britannia Oats,Britannia,118,103.84,12,29
+10716,Snacks,Patanjali Chips,Patanjali,45,34.65,23,101
+10717,Beverages,Patanjali Tea,Patanjali,278,208.5,25,63
+10718,Fruits,ITC Banana,ITC,270,167.4,38,228
+10719,Dairy,Local Butter,Local,302,235.56,22,176
+10720,Dairy,Nestle Paneer,Nestle,165,163.35,1,197
+10721,Fruits,Local Banana,Local,419,364.53,13,113
+10722,Snacks,HUL Nachos,HUL,353,261.22,26,262
+10723,Fruits,Patanjali Apple,Patanjali,486,447.12,8,88
+10724,Breakfast,Tata Oats,Tata,149,92.38,38,156
+10725,Beverages,Parle Coffee,Parle,456,355.68,22,235
+10726,Beverages,Patanjali Cola,Patanjali,174,99.18,43,266
+10727,Breakfast,Local Peanut Butter,Local,72,72,0,261
+10728,Bakery,Local Croissant,Local,331,271.42,18,152
+10729,Vegetables,Nestle Carrot,Nestle,192,159.36,17,166
+10730,Beverages,HUL Tea,HUL,116,105.56,9,264
+10731,Snacks,Local Chips,Local,226,131.08,42,163
+10732,Dairy,Patanjali Milk,Patanjali,171,143.64,16,214
+10733,Personal Care,Amul Toothpaste,Amul,318,174.9,45,292
+10734,Snacks,Tata Cookies,Tata,371,244.86,34,243
+10735,Bakery,HUL Croissant,HUL,452,406.8,10,285
+10736,Dairy,Nestle Paneer,Nestle,261,240.12,8,132
+10737,Frozen,ITC Ice Cream,ITC,355,337.25,5,113
+10738,Bakery,HUL Cake,HUL,235,117.5,50,169
+10739,Bakery,Local Bun,Local,170,120.7,29,60
+10740,Household,Local Detergent,Local,317,193.37,39,36
+10741,Household,Zepto Fresh Floor Cleaner,Zepto Fresh,81,46.17,43,195
+10742,Frozen,Parle Frozen Corn,Parle,47,42.77,9,70
+10743,Snacks,Parle Cookies,Parle,311,220.81,29,73
+10744,Bakery,Nestle Cake,Nestle,269,212.51,21,90
+10745,Bakery,Amul Bread,Amul,251,208.33,17,107
+10746,Dairy,Britannia Cheese,Britannia,270,135,50,45
+10747,Dairy,Parle Cheese,Parle,344,251.12,27,206
+10748,Personal Care,Parle Toothpaste,Parle,22,21.56,2,273
+10749,Snacks,Amul Cookies,Amul,476,380.8,20,271
+10750,Snacks,Amul Chips,Amul,340,183.6,46,127
+10751,Snacks,HUL Cookies,HUL,86,80.84,6,196
+10752,Frozen,HUL Frozen Fries,HUL,105,100.8,4,23
+10753,Beverages,Patanjali Tea,Patanjali,392,262.64,33,268
+10754,Bakery,Britannia Muffin,Britannia,195,134.55,31,183
+10755,Snacks,Parle Nachos,Parle,29,24.94,14,114
+10756,Dairy,Amul Curd,Amul,321,218.28,32,86
+10757,Vegetables,Amul Onion,Amul,212,127.2,40,130
+10758,Frozen,Amul Frozen Fries,Amul,324,314.28,3,55
+10759,Fruits,Nestle Apple,Nestle,233,167.76,28,194
+10760,Vegetables,HUL Capsicum,HUL,262,146.72,44,78
+10761,Snacks,HUL Chips,HUL,235,136.3,42,51
+10762,Frozen,Local Frozen Corn,Local,330,184.8,44,70
+10763,Personal Care,Zepto Fresh Shampoo,Zepto Fresh,388,236.68,39,60
+10764,Beverages,Nestle Juice,Nestle,274,241.12,12,102
+10765,Beverages,Tata Energy Drink,Tata,203,111.65,45,209
+10766,Beverages,Amul Cola,Amul,300,207,31,106
+10767,Household,Tata Dishwash,Tata,21,21,0,45
+10768,Vegetables,Patanjali Capsicum,Patanjali,96,91.2,5,261
+10769,Vegetables,HUL Tomato,HUL,349,300.14,14,233
+10770,Beverages,Patanjali Tea,Patanjali,45,42.3,6,89
+10771,Fruits,ITC Orange,ITC,430,245.1,43,160
+10772,Personal Care,Nestle Shampoo,Nestle,455,236.6,48,23
+10773,Fruits,Britannia Banana,Britannia,188,146.64,22,224
+10774,Breakfast,Nestle Muesli,Nestle,210,165.9,21,93
+10775,Vegetables,Parle Carrot,Parle,253,209.99,17,197
+10776,Household,Britannia Tissue,Britannia,77,70.84,8,30
+10777,Dairy,Parle Milk,Parle,486,306.18,37,247
+10778,Breakfast,Britannia Peanut Butter,Britannia,332,252.32,24,183
+10779,Breakfast,Britannia Oats,Britannia,267,184.23,31,57
+10780,Personal Care,Amul Toothpaste,Amul,52,43.68,16,160
+10781,Fruits,Local Grapes,Local,390,249.6,36,114
+10782,Bakery,Zepto Fresh Croissant,Zepto Fresh,372,208.32,44,48
+10783,Personal Care,Patanjali Soap,Patanjali,197,114.26,42,197
+10784,Dairy,Local Cheese,Local,47,47,0,80
+10785,Frozen,Patanjali Frozen Pizza,Patanjali,465,418.5,10,38
+10786,Household,Tata Dishwash,Tata,189,156.87,17,25
+10787,Frozen,Zepto Fresh Ice Cream,Zepto Fresh,349,265.24,24,206
+10788,Snacks,Patanjali Chips,Patanjali,247,158.08,36,229
+10789,Vegetables,Patanjali Carrot,Patanjali,181,168.33,7,254
+10790,Fruits,Parle Apple,Parle,231,226.38,2,285
+10791,Frozen,Nestle Frozen Peas,Nestle,425,263.5,38,155
+10792,Frozen,Tata Frozen Fries,Tata,355,205.9,42,233
+10793,Bakery,Amul Bun,Amul,438,376.68,14,232
+10794,Bakery,Local Croissant,Local,327,228.9,30,186
+10795,Household,Nestle Detergent,Nestle,408,236.64,42,113
+10796,Fruits,ITC Orange,ITC,444,266.4,40,149
+10797,Frozen,ITC Frozen Fries,ITC,379,356.26,6,23
+10798,Dairy,Britannia Butter,Britannia,440,242,45,209
+10799,Vegetables,Local Onion,Local,120,105.6,12,61
+10800,Personal Care,Patanjali Soap,Patanjali,442,221,50,97
+10801,Bakery,Parle Bread,Parle,43,25.8,40,63
+10802,Household,Local Tissue,Local,278,255.76,8,255
+10803,Fruits,Amul Grapes,Amul,303,221.19,27,299
+10804,Household,Britannia Air Freshener,Britannia,374,235.62,37,88
+10805,Dairy,Parle Milk,Parle,356,220.72,38,164
+10806,Frozen,Parle Frozen Pizza,Parle,331,185.36,44,127
+10807,Beverages,ITC Coffee,ITC,170,122.4,28,68
+10808,Dairy,Local Butter,Local,378,200.34,47,262
+10809,Beverages,ITC Energy Drink,ITC,384,203.52,47,283
+10810,Snacks,Tata Nachos,Tata,339,186.45,45,148
+10811,Bakery,Britannia Cake,Britannia,277,182.82,34,165
+10812,Vegetables,Zepto Fresh Onion,Zepto Fresh,265,166.95,37,292
+10813,Personal Care,HUL Lotion,HUL,469,342.37,27,6
+10814,Frozen,Amul Frozen Peas,Amul,215,195.65,9,27
+10815,Fruits,HUL Banana,HUL,404,202,50,82
+10816,Beverages,Britannia Tea,Britannia,449,435.53,3,151
+10817,Snacks,Amul Crackers,Amul,203,146.16,28,52
+10818,Breakfast,Tata Jam,Tata,400,236,41,287
+10819,Personal Care,Zepto Fresh Soap,Zepto Fresh,421,210.5,50,147
+10820,Fruits,Parle Mango,Parle,233,116.5,50,160
+10821,Frozen,Amul Frozen Peas,Amul,400,336,16,103
+10822,Breakfast,Tata Peanut Butter,Tata,486,291.6,40,188
+10823,Breakfast,Local Jam,Local,120,61.2,49,99
+10824,Beverages,Britannia Coffee,Britannia,369,354.24,4,95
+10825,Dairy,Nestle Cheese,Nestle,213,208.74,2,219
+10826,Beverages,HUL Energy Drink,HUL,86,77.4,10,299
+10827,Beverages,ITC Juice,ITC,258,141.9,45,79
+10828,Fruits,ITC Banana,ITC,325,315.25,3,154
+10829,Household,Zepto Fresh Air Freshener,Zepto Fresh,203,194.88,4,162
+10830,Frozen,Britannia Ice Cream,Britannia,286,274.56,4,258
+10831,Dairy,Zepto Fresh Butter,Zepto Fresh,294,220.5,25,47
+10832,Bakery,Tata Cake,Tata,359,283.61,21,169
+10833,Bakery,Tata Bun,Tata,405,247.05,39,271
+10834,Household,Amul Air Freshener,Amul,78,45.24,42,177
+10835,Household,Local Floor Cleaner,Local,490,298.9,39,124
+10836,Fruits,Parle Orange,Parle,488,244,50,58
+10837,Personal Care,Zepto Fresh Face Wash,Zepto Fresh,390,319.8,18,12
+10838,Frozen,Zepto Fresh Frozen Corn,Zepto Fresh,431,293.08,32,228
+10839,Household,HUL Detergent,HUL,479,282.61,41,98
+10840,Bakery,Nestle Croissant,Nestle,69,62.1,10,275
+10841,Frozen,Nestle Frozen Peas,Nestle,127,73.66,42,109
+10842,Personal Care,Tata Shampoo,Tata,295,165.2,44,222
+10843,Vegetables,Amul Potato,Amul,255,140.25,45,169
+10844,Fruits,Nestle Apple,Nestle,47,41.83,11,128
+10845,Frozen,Local Frozen Peas,Local,440,378.4,14,132
+10846,Personal Care,Patanjali Toothpaste,Patanjali,342,256.5,25,221
+10847,Bakery,Parle Bread,Parle,364,338.52,7,273
+10848,Fruits,Nestle Grapes,Nestle,407,215.71,47,299
+10849,Fruits,ITC Apple,ITC,495,336.6,32,54
+10850,Beverages,Local Tea,Local,64,52.48,18,224
+10851,Personal Care,Amul Toothpaste,Amul,262,235.8,10,273
+10852,Snacks,Parle Nachos,Parle,427,281.82,34,151
+10853,Dairy,ITC Paneer,ITC,25,16.25,35,284
+10854,Dairy,Amul Milk,Amul,22,14.08,36,201
+10855,Frozen,Nestle Frozen Fries,Nestle,176,153.12,13,176
+10856,Snacks,Zepto Fresh Popcorn,Zepto Fresh,92,82.8,10,94
+10857,Snacks,HUL Crackers,HUL,119,110.67,7,92
+10858,Breakfast,Zepto Fresh Oats,Zepto Fresh,256,151.04,41,281
+10859,Vegetables,Nestle Onion,Nestle,148,139.12,6,101
+10860,Breakfast,ITC Peanut Butter,ITC,202,185.84,8,120
+10861,Vegetables,Local Onion,Local,55,48.4,12,162
+10862,Household,ITC Tissue,ITC,335,194.3,42,156
+10863,Breakfast,Local Cereal,Local,310,238.7,23,161
+10864,Personal Care,Amul Soap,Amul,180,153,15,113
+10865,Personal Care,ITC Face Wash,ITC,88,50.16,43,169
+10866,Household,Patanjali Tissue,Patanjali,203,103.53,49,156
+10867,Household,Nestle Air Freshener,Nestle,109,64.31,41,41
+10868,Beverages,Zepto Fresh Cola,Zepto Fresh,120,100.8,16,39
+10869,Vegetables,Zepto Fresh Tomato,Zepto Fresh,343,339.57,1,297
+10870,Breakfast,Local Peanut Butter,Local,128,125.44,2,282
+10871,Beverages,Zepto Fresh Energy Drink,Zepto Fresh,261,153.99,41,76
+10872,Bakery,Tata Muffin,Tata,476,242.76,49,148
+10873,Dairy,Zepto Fresh Butter,Zepto Fresh,281,266.95,5,203
+10874,Bakery,Amul Croissant,Amul,359,305.15,15,84
+10875,Frozen,Patanjali Ice Cream,Patanjali,101,89.89,11,289
+10876,Breakfast,Patanjali Cereal,Patanjali,500,390,22,20
+10877,Snacks,Tata Popcorn,Tata,52,43.68,16,189
+10878,Snacks,Tata Chips,Tata,285,142.5,50,184
+10879,Personal Care,Patanjali Toothpaste,Patanjali,471,461.58,2,20
+10880,Bakery,Zepto Fresh Bread,Zepto Fresh,344,285.52,17,134
+10881,Breakfast,Local Jam,Local,109,82.84,24,193
+10882,Bakery,Nestle Croissant,Nestle,284,238.56,16,192
+10883,Snacks,Parle Crackers,Parle,200,156,22,249
+10884,Household,Amul Air Freshener,Amul,276,253.92,8,225
+10885,Dairy,Nestle Curd,Nestle,283,166.97,41,143
+10886,Snacks,Britannia Nachos,Britannia,100,77,23,60
+10887,Snacks,ITC Popcorn,ITC,388,360.84,7,246
+10888,Household,Tata Tissue,Tata,322,289.8,10,210
+10889,Fruits,Amul Banana,Amul,85,54.4,36,82
+10890,Dairy,Amul Cheese,Amul,476,304.64,36,75
+10891,Fruits,HUL Banana,HUL,492,437.88,11,264
+10892,Personal Care,Local Lotion,Local,346,342.54,1,145
+10893,Vegetables,Patanjali Potato,Patanjali,330,231,30,246
+10894,Dairy,Parle Curd,Parle,327,297.57,9,298
+10895,Dairy,Zepto Fresh Cheese,Zepto Fresh,155,139.5,10,175
+10896,Household,Local Air Freshener,Local,55,47.3,14,193
+10897,Personal Care,Nestle Soap,Nestle,28,24.64,12,267
+10898,Frozen,Britannia Frozen Pizza,Britannia,330,310.2,6,90
+10899,Household,Local Air Freshener,Local,39,19.5,50,272
+10900,Frozen,Nestle Frozen Peas,Nestle,266,154.28,42,66
+10901,Breakfast,Amul Jam,Amul,479,244.29,49,220
+10902,Frozen,ITC Frozen Pizza,ITC,467,457.66,2,271
+10903,Personal Care,Patanjali Soap,Patanjali,424,216.24,49,195
+10904,Bakery,Local Croissant,Local,70,51.1,27,68
+10905,Beverages,Tata Coffee,Tata,485,460.75,5,145
+10906,Breakfast,Parle Jam,Parle,151,132.88,12,2
+10907,Fruits,Zepto Fresh Grapes,Zepto Fresh,80,53.6,33,3
+10908,Personal Care,ITC Soap,ITC,229,176.33,23,54
+10909,Dairy,Local Butter,Local,149,125.16,16,274
+10910,Personal Care,ITC Lotion,ITC,333,276.39,17,203
+10911,Snacks,Zepto Fresh Popcorn,Zepto Fresh,421,273.65,35,247
+10912,Dairy,Zepto Fresh Paneer,Zepto Fresh,304,212.8,30,129
+10913,Beverages,ITC Energy Drink,ITC,416,228.8,45,203
+10914,Dairy,Tata Milk,Tata,248,124,50,82
+10915,Vegetables,Zepto Fresh Potato,Zepto Fresh,225,112.5,50,173
+10916,Frozen,Amul Frozen Fries,Amul,102,77.52,24,2
+10917,Vegetables,Patanjali Potato,Patanjali,494,306.28,38,222
+10918,Vegetables,HUL Tomato,HUL,133,102.41,23,40
+10919,Breakfast,Parle Oats,Parle,496,372,25,266
+10920,Beverages,Amul Energy Drink,Amul,416,370.24,11,253
+10921,Household,Tata Detergent,Tata,455,263.9,42,265
+10922,Beverages,Amul Cola,Amul,421,261.02,38,261
+10923,Frozen,Local Ice Cream,Local,106,60.42,43,18
+10924,Bakery,Amul Cake,Amul,100,95,5,141
+10925,Personal Care,Parle Face Wash,Parle,227,143.01,37,102
+10926,Frozen,Nestle Frozen Peas,Nestle,490,465.5,5,281
+10927,Beverages,Local Energy Drink,Local,198,154.44,22,141
+10928,Snacks,Tata Crackers,Tata,252,189,25,294
+10929,Fruits,Britannia Orange,Britannia,228,155.04,32,54
+10930,Frozen,Zepto Fresh Frozen Peas,Zepto Fresh,170,134.3,21,59
+10931,Frozen,Zepto Fresh Frozen Corn,Zepto Fresh,436,218,50,294
+10932,Beverages,Parle Coffee,Parle,308,215.6,30,124
+10933,Bakery,Patanjali Muffin,Patanjali,479,301.77,37,14
+10934,Household,HUL Detergent,HUL,54,41.04,24,112
+10935,Snacks,Parle Cookies,Parle,200,134,33,274
+10936,Fruits,Tata Orange,Tata,167,158.65,5,204
+10937,Bakery,Zepto Fresh Bread,Zepto Fresh,496,441.44,11,243
+10938,Bakery,Tata Bun,Tata,477,305.28,36,137
+10939,Dairy,Patanjali Curd,Patanjali,397,349.36,12,120
+10940,Snacks,Tata Cookies,Tata,137,120.56,12,127
+10941,Breakfast,Britannia Muesli,Britannia,418,392.92,6,61
+10942,Vegetables,Local Carrot,Local,23,11.96,48,277
+10943,Fruits,ITC Mango,ITC,337,269.6,20,252
+10944,Breakfast,Patanjali Muesli,Patanjali,113,58.76,48,261
+10945,Beverages,Tata Coffee,Tata,404,258.56,36,65
+10946,Fruits,Parle Grapes,Parle,264,174.24,34,16
+10947,Frozen,Parle Frozen Corn,Parle,460,262.2,43,89
+10948,Household,Zepto Fresh Detergent,Zepto Fresh,255,204,20,4
+10949,Fruits,Parle Banana,Parle,317,297.98,6,166
+10950,Bakery,HUL Croissant,HUL,115,74.75,35,134
+10951,Snacks,Patanjali Cookies,Patanjali,333,263.07,21,187
+10952,Dairy,Parle Butter,Parle,127,93.98,26,190
+10953,Bakery,HUL Muffin,HUL,250,222.5,11,292
+10954,Dairy,Tata Cheese,Tata,436,409.84,6,138
+10955,Snacks,Parle Crackers,Parle,458,348.08,24,100
+10956,Dairy,Patanjali Curd,Patanjali,432,432,0,90
+10957,Personal Care,Britannia Toothpaste,Britannia,477,286.2,40,264
+10958,Frozen,Patanjali Frozen Corn,Patanjali,173,145.32,16,287
+10959,Breakfast,Parle Oats,Parle,70,39.2,44,83
+10960,Fruits,HUL Banana,HUL,263,157.8,40,49
+10961,Household,HUL Dishwash,HUL,204,157.08,23,286
+10962,Frozen,ITC Frozen Corn,ITC,30,22.2,26,62
+10963,Bakery,Tata Croissant,Tata,315,201.6,36,275
+10964,Dairy,ITC Paneer,ITC,186,106.02,43,261
+10965,Household,Nestle Tissue,Nestle,215,131.15,39,146
+10966,Household,Britannia Floor Cleaner,Britannia,347,274.13,21,215
+10967,Breakfast,Parle Jam,Parle,454,435.84,4,40
+10968,Dairy,Tata Paneer,Tata,180,144,20,149
+10969,Beverages,Parle Energy Drink,Parle,158,113.76,28,185
+10970,Breakfast,Patanjali Jam,Patanjali,231,207.9,10,94
+10971,Fruits,Tata Banana,Tata,358,300.72,16,40
+10972,Snacks,Parle Nachos,Parle,72,67.68,6,32
+10973,Household,Amul Air Freshener,Amul,33,16.83,49,203
+10974,Frozen,Nestle Frozen Peas,Nestle,154,93.94,39,79
+10975,Vegetables,HUL Carrot,HUL,137,116.45,15,145
+10976,Household,Britannia Floor Cleaner,Britannia,289,260.1,10,14
+10977,Fruits,ITC Orange,ITC,462,323.4,30,239
+10978,Frozen,Zepto Fresh Frozen Corn,Zepto Fresh,247,227.24,8,276
+10979,Dairy,Local Cheese,Local,253,151.8,40,288
+10980,Personal Care,Zepto Fresh Lotion,Zepto Fresh,178,138.84,22,246
+10981,Frozen,Nestle Ice Cream,Nestle,246,199.26,19,187
+10982,Personal Care,Britannia Face Wash,Britannia,175,175,0,0
+10983,Frozen,ITC Ice Cream,ITC,166,116.2,30,273
+10984,Fruits,Patanjali Mango,Patanjali,173,173,0,220
+10985,Beverages,Tata Energy Drink,Tata,427,427,0,280
+10986,Bakery,Parle Cake,Parle,471,306.15,35,223
+10987,Personal Care,Britannia Soap,Britannia,386,204.58,47,199
+10988,Personal Care,HUL Soap,HUL,60,43.8,27,122
+10989,Frozen,HUL Frozen Fries,HUL,165,97.35,41,272
+10990,Beverages,Tata Coffee,Tata,456,437.76,4,93
+10991,Dairy,Nestle Paneer,Nestle,346,245.66,29,231
+10992,Beverages,Patanjali Energy Drink,Patanjali,116,92.8,20,9
+10993,Dairy,Zepto Fresh Milk,Zepto Fresh,31,27.59,11,52
+10994,Beverages,Britannia Tea,Britannia,386,277.92,28,4
+10995,Snacks,Britannia Chips,Britannia,27,18.63,31,111
+10996,Bakery,HUL Muffin,HUL,422,291.18,31,190
+10997,Household,ITC Detergent,ITC,61,31.72,48,74
+10998,Fruits,Parle Orange,Parle,56,36.96,34,240
+10999,Dairy,HUL Curd,HUL,438,332.88,24,6
+11000,Vegetables,Parle Potato,Parle,414,298.08,28,126
